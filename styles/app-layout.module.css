@@ -1,0 +1,88 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.sidebar {
+  width: 240px;
+  padding: 2rem 1.5rem;
+  background: #020617;
+  border-right: 1px solid rgba(148, 163, 184, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f8fafc;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.navLink {
+  color: #94a3b8;
+  text-decoration: none;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.55rem;
+  font-weight: 500;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.navLink:hover {
+  color: #e2e8f0;
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.activeLink {
+  color: #f8fafc;
+  background: rgba(59, 130, 246, 0.25);
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  background: #0b1221;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.userBadge {
+  background: rgba(148, 163, 184, 0.2);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.logoutButton {
+  background: #1d283a;
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  padding: 0.45rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.logoutButton:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.logoutButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

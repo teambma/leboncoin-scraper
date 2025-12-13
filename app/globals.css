@@ -1,0 +1,34 @@
+:root {
+  --background: #0b0c10;
+  --foreground: #1f2833;
+  --border: #3d4a5a;
+  --accent: #ff6b35;
+  --accent-dark: #e85a2a;
+  --text-primary: #f5f7fa;
+  --text-secondary: #cbd5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--background);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+input, select, button, textarea {
+  font: inherit;
+}

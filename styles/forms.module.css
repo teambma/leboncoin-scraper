@@ -1,0 +1,74 @@
+.heading {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.subcopy {
+  color: #94a3b8;
+  margin-bottom: 1.5rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.fieldGroup label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.fieldGroup input {
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 0.6rem;
+  padding: 0.75rem;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.fieldGroup input:focus {
+  outline: 2px solid rgba(59, 130, 246, 0.5);
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.primary {
+  width: 100%;
+  margin-top: 0.4rem;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  border: none;
+  border-radius: 0.65rem;
+  padding: 0.85rem;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.error {
+  margin-top: 0.75rem;
+  color: #f87171;
+}
+
+.altAction {
+  margin-top: 1.5rem;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.altAction a {
+  color: #c084fc;
+  text-decoration: underline;
+}

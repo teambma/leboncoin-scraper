@@ -1,0 +1,19 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, rgba(59, 130, 246, 0.25), transparent 55%),
+    #020617;
+  padding: 2rem;
+}
+
+.panel {
+  width: min(420px, 100%);
+  background: #0b1221;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  box-shadow: 0 25px 70px rgba(15, 23, 42, 0.55);
+  color: #e2e8f0;
+}
